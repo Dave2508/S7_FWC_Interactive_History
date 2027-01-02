@@ -14,3 +14,4 @@ The application allows users to select the charts they want to display and explo
 ## 🌐 Live Demo
 
 Access the interactive web application here:
+https://s7-fwc-interactive-history.onrender.com
