@@ -1,11 +1,14 @@
 import pandas as pd
 import plotly.graph_objects as go  # Importación de plotly.graph_objects como go
 import streamlit as st
+from pathlib import Path
 from encabezado import mostrar_encabezado
 
-# Leer los datos del archivo CSV
-fwc_df = pd.read_csv(
-    '/Users/dave/Documents/Tripleten/S7-Project/S7_FWC_Interactive_History/fifa_world_cup_all_matches_1930_2026.csv')
+# Obtener la ruta del CSV desde el directorio del proyecto
+csv_path = Path(__file__).with_name('fifa_world_cup_all_matches_1930_2026.csv')
+
+# Cargar el conjunto de datos
+fwc_df = pd.read_csv(csv_path)
 
 mostrar_encabezado()
 
